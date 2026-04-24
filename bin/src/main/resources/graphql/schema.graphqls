@@ -1,0 +1,15 @@
+type Product
+{
+    id:ID,
+    productName:String,
+    type:String,
+    price:Int,
+    weight:Float,
+    modelNumber:String
+}
+
+type Query
+{
+    getProduct:[Product]
+    getByType(type:String):[Product]
+}
